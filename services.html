@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Prodmast</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"><i class="fa-solid fa-shapes"></i></div>
+                Prodmast
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li id="auth-links">
+                    <a href="#" id="login-btn">Login</a>
+                    <a href="#" id="signup-btn" class="nav-signup">Sign Up</a>
+                </li>
+            </ul>
+            <div id="user-controls" style="display: none;">
+                <span id="welcome-msg">Welcome, User</span>
+                <a href="#" id="logout-btn" class="btn btn-secondary">Logout</a>
+            </div>
+            <a href="#" class="btn btn-primary-outline">Book Demo</a>
+        </div>
+    </nav>
+
+    <!-- Services Hero -->
+    <section class="hero small-hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Our <span class="highlight">Services</span></h1>
+                <p class="hero-subtext">Comprehensive solutions for modern manufacturing.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Services List -->
+    <section class="services-list" style="padding: 80px 0; background-color: var(--primary-dark); color: #fff;">
+        <div class="container">
+            <!-- Reuse service grid style but with more details if needed, or stick to the grid -->
+            <div class="services-grid" style="grid-template-columns: repeat(2, 1fr);">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="icon-box"><i class="fa-solid fa-industry"></i></div>
+                    <h3>Output Analysis</h3>
+                    <p>We use advanced sensors and AI algorithms to analyze your production line's output in real-time,
+                        identifying bottlenecks and inefficiencies before they impact your bottom line.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="icon-box"><i class="fa-solid fa-microchip"></i></div>
+                    <h3>Custom Manufacturing</h3>
+                    <p>Our bespoke manufacturing solutions allow for meaningful customization at scale. We adapt our
+                        systems to your specific product requirements.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="icon-box"><i class="fa-solid fa-check-double"></i></div>
+                    <h3>Quality Control</h3>
+                    <p>Automated visual inspection systems ensure that every product meets your rigorous quality
+                        standards, reducing waste and returns.</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="icon-box"><i class="fa-solid fa-rocket"></i></div>
+                    <h3>Technology Upgrade</h3>
+                    <p>We help legacy factories transition to Industry 4.0 with seamless IoT integration and cloud
+                        connectivity upgrades.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo white-logo">
+                        <div class="logo-icon"><i class="fa-solid fa-shapes"></i></div>
+                        Prodmast
+                    </div>
+                    <p>Revolutionizing manufacturing process with data-driven solutions.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-col">
+                        <h4>Company</h4>
+                        <a href="about.html">About Us</a>
+                        <a href="services.html">Services</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                    <!-- Stats links -->
+                    <div class="link-col">
+                        <h4>Industries</h4>
+                        <a href="#">Automotive</a>
+                        <a href="#">Hardware</a>
+                        <a href="#">Energy</a>
+                    </div>
+                    <div class="link-col">
+                        <h4>Resources</h4>
+                        <a href="#">Blog</a>
+                        <a href="#">Case Studies</a>
+                        <a href="#">Help Center</a>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <h4>Social</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Prodmast. All rights reserved.</p>
+                <p>Designed by XY</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Auth Modals -->
+    <div id="auth-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="login-form-container">
+                <h2>Welcome Back</h2>
+                <p>Login to access your dashboard</p>
+                <form id="login-form">
+                    <div class="form-group"><label>Email</label><input type="email" id="login-email" required></div>
+                    <div class="form-group"><label>Password</label><input type="password" id="login-password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width-btn">Login</button>
+                    <p class="form-footer">Don't have an account? <a href="#" id="switch-to-signup">Sign Up</a></p>
+                </form>
+            </div>
+            <div id="signup-form-container" style="display: none;">
+                <h2>Create Account</h2>
+                <p>Join Prodmast today</p>
+                <form id="signup-form">
+                    <div class="form-group"><label>Full Name</label><input type="text" id="signup-name" required></div>
+                    <div class="form-group"><label>Email</label><input type="email" id="signup-email" required></div>
+                    <div class="form-group"><label>Password</label><input type="password" id="signup-password" required
+                            minlength="6"></div>
+                    <button type="submit" class="btn btn-primary full-width-btn">Sign Up</button>
+                    <p class="form-footer">Already have an account? <a href="#" id="switch-to-login">Login</a></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+
+</html>

@@ -9,9 +9,7 @@
     --text-primary: #ffffff;
     --text-secondary: #a0a0a0;
     --text-dark: #121212;
-
     --font-main: 'Manrope', sans-serif;
-
     --transition: all 0.3s ease;
 }
 
@@ -35,7 +33,9 @@ body {
     color: var(--text-dark);
 }
 
+
 /* Utilities */
+
 .container {
     max-width: 1200px;
     margin: 0 auto;
@@ -84,7 +84,9 @@ body {
     padding: 10px 20px;
 }
 
+
 /* Navbar */
+
 .navbar {
     padding: 20px 0;
     background-color: var(--white);
@@ -133,6 +135,7 @@ body {
 
 
 /* Hero Section */
+
 .hero {
     background-color: #f7f9fc;
     /* Very light grey/blue tint */
@@ -185,7 +188,9 @@ body {
     gap: 15px;
 }
 
+
 /* Floating Icons in Hero */
+
 .floating-icons {
     position: absolute;
     width: 100%;
@@ -217,6 +222,7 @@ body {
 
 
 /* Hero Visuals Grid */
+
 .hero-visuals {
     max-width: 1000px;
     margin: 0 auto;
@@ -241,7 +247,9 @@ body {
     justify-content: flex-end;
 }
 
+
 /* Card 1: Image */
+
 .card-image {
     background-color: #ddd;
     height: 280px;
@@ -258,7 +266,9 @@ body {
     border-radius: 20px;
 }
 
+
 /* Card 2: Dark Stat */
+
 .card-stat-1 {
     background-color: var(--primary-dark);
     color: var(--white);
@@ -276,7 +286,9 @@ body {
     opacity: 0.8;
 }
 
+
 /* Card 3: White Stat with chart */
+
 .white-card {
     background-color: var(--white);
     height: 180px;
@@ -303,7 +315,9 @@ body {
     color: var(--primary-dark);
 }
 
+
 /* Card 4: Lime Stat + Feature */
+
 .lime-card {
     background-color: #e6ffb3;
     /* Light Lime */
@@ -339,6 +353,7 @@ body {
 
 
 /* Re-doing the grid to match image better */
+
 .visual-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -373,7 +388,9 @@ body {
     background: linear-gradient(135deg, #d4ff50, #bbf264);
 }
 
+
 /* Services Section */
+
 .services {
     background-color: var(--primary-dark);
     padding: 100px 0;
@@ -451,7 +468,9 @@ body {
     opacity: 1;
 }
 
+
 /* Benefits Section */
+
 .benefits {
     padding: 100px 0;
     background-color: var(--white);
@@ -554,7 +573,9 @@ body {
     bottom: 25%;
 }
 
+
 /* Dashboard Mockup Styles */
+
 .dashboard-header {
     display: flex;
     justify-content: space-between;
@@ -607,6 +628,7 @@ body {
 
 
 /* Pricing Section */
+
 .pricing {
     background-color: #0b1a1a;
     color: var(--white);
@@ -740,7 +762,9 @@ body {
     color: var(--accent);
 }
 
+
 /* Professional Banner */
+
 .pro-banner {
     max-width: 900px;
     margin: 0 auto;
@@ -777,7 +801,9 @@ body {
     background-color: #a8db4d;
 }
 
+
 /* Integrations Section */
+
 .integrations {
     padding: 100px 0;
     background-color: #f7fff0;
@@ -868,7 +894,9 @@ body {
     right: 0;
 }
 
+
 /* CTA Section */
+
 .cta-section {
     padding: 100px 0;
     background-color: #082020;
@@ -888,7 +916,9 @@ body {
     margin-bottom: 30px;
 }
 
+
 /* Footer */
+
 .footer {
     background-color: #000;
     color: #fff;
@@ -966,27 +996,24 @@ body {
 
 
 /* Responsive */
+
 @media (max-width: 900px) {
     .visual-grid {
         grid-template-columns: repeat(2, 1fr);
     }
-
     .services-grid {
         grid-template-columns: repeat(2, 1fr);
     }
-
     .benefits-container,
     .pricing-grid,
     .int-container {
         grid-template-columns: 1fr;
     }
-
     .pro-banner {
         flex-direction: column;
         text-align: center;
         gap: 20px;
     }
-
     .visual-stack {
         margin-bottom: 50px;
     }
@@ -997,48 +1024,177 @@ body {
         flex-direction: column;
         gap: 15px;
     }
-
     .nav-links {
         gap: 15px;
         font-size: 0.9rem;
         flex-wrap: wrap;
         justify-content: center;
     }
-
     .hero h1 {
         font-size: 2.5rem;
     }
-
     .visual-grid {
         grid-template-columns: 1fr;
     }
-
     .services-grid {
         grid-template-columns: 1fr;
     }
-
     .visual-stack {
         height: 300px;
     }
-
     .circle-orbit {
         width: 300px;
         height: 300px;
     }
-
     .pricing-header h2,
     .benefits-content h2,
     .section-header h2 {
         font-size: 2rem;
     }
-
     .footer-top {
         flex-direction: column;
         gap: 40px;
     }
-
     .footer-links {
         flex-direction: column;
         gap: 30px;
     }
+}
+
+
+/* Auth Modal Styles */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: var(--white);
+    margin: 10% auto;
+    padding: 40px;
+    border: 1px solid #888;
+    width: 90%;
+    max-width: 450px;
+    border-radius: 20px;
+    position: relative;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+    animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.close-modal {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    position: absolute;
+    right: 20px;
+    top: 15px;
+}
+
+.close-modal:hover,
+.close-modal:focus {
+    color: var(--text-dark);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.modal h2 {
+    color: var(--primary-dark);
+    margin-bottom: 5px;
+}
+
+.modal p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--primary-dark);
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+.form-group input:focus {
+    border-color: var(--primary-dark);
+    outline: none;
+    background: #fdfdfd;
+}
+
+.full-width-btn {
+    width: 100%;
+    border: none;
+    padding: 14px;
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+.form-footer {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.form-footer a {
+    color: var(--primary-dark);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.form-footer a:hover {
+    text-decoration: underline;
+}
+
+.nav-signup {
+    color: var(--primary-dark) !important;
+    font-weight: 700 !important;
+}
+
+#user-controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-right: 15px;
+}
+
+#welcome-msg {
+    font-weight: 600;
+    color: var(--primary-dark);
 }
